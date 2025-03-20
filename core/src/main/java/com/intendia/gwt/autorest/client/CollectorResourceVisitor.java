@@ -56,7 +56,7 @@ public abstract class CollectorResourceVisitor implements ResourceVisitor {
     }
 
     public ResourceVisitor path(String path) {
-        if (path.isEmpty()) throw new IllegalArgumentException("non-empty path required");
+        if (path.isEmpty() || path.equals("/")) return this;
         this.paths.add(path);
         return this;
     }
