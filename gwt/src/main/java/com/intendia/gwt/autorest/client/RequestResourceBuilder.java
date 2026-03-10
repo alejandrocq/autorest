@@ -2,10 +2,10 @@ package com.intendia.gwt.autorest.client;
 
 import static elemental2.core.Global.encodeURIComponent;
 import static java.util.Objects.requireNonNull;
-import static javax.ws.rs.core.HttpHeaders.ACCEPT;
-import static javax.ws.rs.core.HttpHeaders.CONTENT_TYPE;
-import static javax.ws.rs.core.MediaType.APPLICATION_JSON;
-import static javax.ws.rs.core.MediaType.MULTIPART_FORM_DATA;
+import static jakarta.ws.rs.core.HttpHeaders.ACCEPT;
+import static jakarta.ws.rs.core.HttpHeaders.CONTENT_TYPE;
+import static jakarta.ws.rs.core.MediaType.APPLICATION_JSON;
+import static jakarta.ws.rs.core.MediaType.MULTIPART_FORM_DATA;
 
 import com.intendia.gwt.autorest.client.RequestResponseException.FailedStatusCodeException;
 import com.intendia.gwt.autorest.client.RequestResponseException.ResponseFormatException;
